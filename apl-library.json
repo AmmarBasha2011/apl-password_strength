@@ -1,0 +1,20 @@
+{
+  "name": "password_strength",
+  "package": "password-strength",
+  "version": "1.0.0",
+  "title": "مكتبة password_strength — مكتبة password_strength للغة APL للغة APL",
+  "description": "مكتبة password_strength للغة APL. كلمات عربية للغة APL تلف حزمة password_strength.",
+  "entry": "password_strength_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "password-strength"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "password_strength"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-password_strength"
+}
